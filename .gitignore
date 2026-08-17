@@ -1,0 +1,8 @@
+# Local typecheck shims (absolute symlinks to the machine's pi install)
+spike/node_modules/
+
+# Spike trace output when run from this repo
+.pi-advisor-spike/
+
+# Agent mesh relay config, not part of this repository's source
+.pi/
